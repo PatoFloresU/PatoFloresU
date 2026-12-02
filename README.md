@@ -16,12 +16,6 @@ In this individual project, I normalized six performance metrics by position for
 
 [Project and graph](https://github.com/PatoFloresU/worlds-2024-topological-analysis) · [Executed Python notebook](https://github.com/PatoFloresU/worlds-2024-topological-analysis/blob/main/Worlds_2024_Analysis.ipynb)
 
-## Prioritizing interplant supply routes with Ternium
-
-Which routes should an operations team review first? In a six-person university team, we compared a model based on routine dispatch measures with one that also captured patterns across shipments. I organized three analysis notebooks, refined the workflow that turned model outputs into a route ranking, and documented the dependencies and steps my teammates could use to reproduce it.
-
-[Read the Ternium project brief](https://github.com/PatoFloresU/PatoFloresU/blob/main/Ternium_Route_Prioritization.pdf)
-
 ## Digital identity and document verification for Casa Monarca
 
 Our five-person team built an academic prototype for a nonprofit that supports people in migration. The goal was to let a recipient verify who signed a document while keeping unrelated records private. I helped define which documents and external verifiers to prioritize, examined access and audit responsibilities in my individual assessment, and co-authored the 18-page user manual.
