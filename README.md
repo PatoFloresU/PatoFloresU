@@ -6,7 +6,7 @@ I study Data Science and Mathematics Engineering at Tecnológico de Monterrey in
 
 I am the first and corresponding author of a study on a question about my city. Does the difference between early- and late-morning pollution change when school is in session? I wrote the analysis software and organized it into 11 Jupyter notebooks. We compared three years of hourly measurements from 15 monitoring stations and examined five pollutants.
 
-The clearest result was for carbon monoxide. The early-to-late morning concentration ratio was 4.6% higher during school terms than during vacations (95% confidence interval, 1.5% to 7.7%). I presented the findings in Tokyo and received the **Best Presentation** award at ACESD 2026. The paper, co-authored with Raúl Gómez Muñoz and Blanca Rosa Ruiz Hernández, was **accepted for publication in the ACESD 2026 conference proceedings**.
+The clearest result was for carbon monoxide. The early-to-late morning concentration ratio was 4.6% higher during school terms than during vacations (95% confidence interval, 1.5% to 7.7%). I presented the findings in English at ACESD 2026 in Tokyo. My individual Expo Ingenierías entry on this research placed third in its category at Tecnológico de Monterrey. The paper, co-authored with Raúl Gómez Muñoz and Blanca Rosa Ruiz Hernández, was **accepted for publication in the ACESD 2026 conference proceedings**.
 
 [Analysis code and results](https://github.com/PatoFloresU/monterrey-school-calendar-air-quality) · [One-page research brief](https://github.com/PatoFloresU/PatoFloresU/blob/main/Monterrey_Air_Quality_Project_Brief.pdf)
 
